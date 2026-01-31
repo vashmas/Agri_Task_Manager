@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Agri Smart Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌾 Agri Task Manager</h1>
+
+    <div class="input-box">
+      <input type="text" id="taskInput" placeholder="Enter farm task...">
+      <select id="category">
+        <option value="General">General</option>
+        <option value="Irrigation">Irrigation</option>
+        <option value="Harvest">Harvest</option>
+        <option value="Soil">Soil</option>
+      </select>
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    <div class="filters">
+      <button onclick="filterTasks('all')">All</button>
+      <button onclick="filterTasks('completed')">Completed</button>
+      <button onclick="filterTasks('pending')">Pending</button>
+    </div>
+    <div class="counter">
+  <span id="totalTasks">Total: 0</span>
+  <span id="completedTasks">Completed: 0</span>
+  <span id="pendingTasks">Pending: 0</span>
+</div>
+
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
