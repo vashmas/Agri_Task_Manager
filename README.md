@@ -21,6 +21,8 @@ I developed this app as a practical front-end project with a real-world theme, f
 
 > Persistent data storage using LocalStorage 💾
 
+>Mobile Friendly
+
 🛠️ Tech Stack
 
 > HTML5
